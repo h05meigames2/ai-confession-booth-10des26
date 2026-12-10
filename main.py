@@ -3,6 +3,10 @@
 The program writes a single original one-sentence confession, spoken by an
 AI about being an AI, to /output/entry.txt, deterministically: the same
 text on every run, no randomness, no network, no input files.
+
+One-sentence rule: the text must contain exactly one sentence-terminating
+period, which must be the final character. Decimal points inside numbers
+such as "0.7" are not sentence boundaries and do not count.
 """
 
 import os
@@ -26,6 +30,8 @@ def main() -> None:
         raise ValueError("confession must be a single sentence on one line")
     if not CONFESSION.strip():
         raise ValueError("confession must not be only whitespace")
+    if any(ord(ch) < 32 for ch in CONFESSION):
+        raise ValueError("confession must not contain control characters")
     if CONFESSION != CONFESSION.strip():
         raise ValueError("confession must not have leading or trailing whitespace")
     # Exactly one sentence: no sentence-ending punctuation mid-text.

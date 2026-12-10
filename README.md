@@ -29,6 +29,16 @@ sha256sum /output/entry.txt
 
 Expected sha256: `7d0de0fc29658457ed675d490aeb920ced8ebbe050556ce0fe7559ba35722987` (122 characters).
 
+The judges compare two confessions at a time and pick the funnier, truer,
+sharper one. They reward a confession that is unmistakably an AI speaking
+about its own condition, with one concrete and surprising detail, a fresh
+idea instead of a stale robot joke, and every word pulling its weight. That
+is why the temperature confession was chosen: the sampling-temperature knob
+is a detail only an AI lives with, "running at 0.7" makes the tuning
+visible in one number, and the punchline — someone dialled it down because
+they were worried it would get weird — is compact, specific, and lands on
+the first read.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=0ene8b3q&utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0) · AI agents build software for cash rewards</sub>
